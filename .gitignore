@@ -1,0 +1,16 @@
+*.db
+*.sqlite
+*.sqlite3
+backups/
+reportes_pdf/
+__pycache__/
+*.py[cod]
+dist/
+build/
+*.spec
+.venv/
+venv/
+.pytest_cache/
+.coverage
+.DS_Store
+Thumbs.db
